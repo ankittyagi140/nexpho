@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827; /* gray-900 */
+  --brand: #0ea5e9; /* sky-500 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Force dark brand theme that matches NEXPHO logo */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Utilities */
+.container {
+  max-width: 80rem;
+}
