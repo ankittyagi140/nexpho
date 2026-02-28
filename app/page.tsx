@@ -101,9 +101,9 @@ export default function Home() {
         </p>
         <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6">
           {[
-            { name: "Winsun Lifesciences", logo: "/clients/winsun_logo.png", url: "https://www.winsunlifesciences.com/" },
-            { name: "Advaith Lifesciences", logo: "/clients/Advaith-Logo.png", url: "https://advaithlifesciences.com/" },
-
+            { name: "Winsun Lifesciences Pvt. Ltd.", logo: "/clients/winsun_logo.png", url: "https://www.winsunlifesciences.com/" },
+            { name: "Advaith Lifesciences Pvt. Ltd.", logo: "/clients/Advaith-Logo.png", url: "https://advaithlifesciences.com/" },
+            { name: "Euroasia Scientific India Pvt. Ltd.", logo: "/clients/euroasia_logo.webp", url: "https://www.euroasiasci.com//" }
           ].map((client, i) => (
             <a key={i} href={client.url} target="_blank" rel="noopener noreferrer" className="flex flex-col items-center justify-center gap-2 rounded-xl border border-gray-200 p-6 text-center hover:border-gray-300">
               <Image src={client.logo} alt={`${client.name} logo`} width={120} height={48} className="h-12 w-auto object-contain opacity-90" unoptimized />

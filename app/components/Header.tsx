@@ -58,7 +58,7 @@ export default function Header() {
                             height={62}
                             priority
                             unoptimized
-                            className="h-12 w-auto md:h-14"
+                            className="h-14 w-auto md:h-16"
                         />
                     </Link>
                 </div>
@@ -87,7 +87,7 @@ export default function Header() {
                         <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" onClick={() => setOpen(false)} />
                         <div className="absolute right-0 top-0 h-full w-80 translate-x-0 overflow-y-auto border-l border-gray-200 bg-white p-4 shadow-xl">
                             <div className="flex items-center justify-between">
-                                <Image src="/nexpho_logo.png" alt="Nexpho" width={150} height={30} unoptimized className="h-6 w-auto" />
+                                <Image src="/nexpho_logo.png" alt="Nexpho" width={200} height={40} unoptimized className="h-8 w-auto" />
                                 <button aria-label="Close" onClick={() => setOpen(false)} className="rounded p-2 hover:bg-gray-50">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" className="h-5 w-5"><path d="M6 6l12 12M18 6L6 18" strokeWidth="2" /></svg>
                                 </button>
